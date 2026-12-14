@@ -1,6 +1,6 @@
-# Bakr Electric: case study
+# Matjari mini («متجري mini»): case study
 
-An offline Arabic desktop app for an Egyptian electrical goods store. It replaces the paper notebooks for products, stock, client credit accounts and sales invoices, on one Windows PC with no internet.
+An offline Arabic desktop app for small retail stores. It started as custom software for an Egyptian electrical goods store (that deal ended and it was never installed there), and is now a general store product. It replaces the paper notebooks for products, stock, client credit accounts and sales invoices, on one Windows PC with no internet.
 
 > **The source code is private.** This repo shows what I built and how. A code walkthrough is available on request.
 
